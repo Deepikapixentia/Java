@@ -10,9 +10,9 @@ public class HashMapPrac {
 		
 		HashMap<Integer, String> hm=new HashMap<Integer, String>();
 		hm.put(101, "deepika");
-		hm.put(102, "Deepak");
+		hm.put(102, "Vamsi");
 		hm.put(103, "Aradhana");
-		hm.put(104, "Aru");
+		hm.put(104, "Thanmay");
 		hm.put(105, "FLM");
 		
 		System.out.println("size of the map is "+hm.size());
